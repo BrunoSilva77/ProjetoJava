@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F0F0F5"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bem-vindo ao Projetin"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#3232C8"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/buttonCadastrar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ir para Cadastro"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:backgroundTint="#64C864"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/buttonExibir"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ver Informações"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:backgroundTint="#329632"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
